@@ -1,12 +1,6 @@
-/[Ll]ibrary/ 
-/[Tt]emp/ 
-/[Oo]bj/ 
-/[Bb]uild/ 
-/[Bb]uilds/ 
-/[Ll]ogs/ 
-/[Uu]ser[Ss]ettings/ 
-/.vs/ 
-*.csproj 
-*.unityproj 
-*.sln 
-*.user
+{
+  "version": "1.0",
+  "components": [
+    "Microsoft.VisualStudio.Workload.ManagedGame"
+  ]
+}
